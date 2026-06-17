@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Ebaad | Software Engineer Portfolio</title>
+    <!-- Tailwind CSS CDN for styling without installation -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans antialiased">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-gray-900/90 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-tight text-indigo-400">&lt;Ebaad.dev /&gt;</a>
+            <div class="space-x-6 text-sm font-medium text-gray-400">
+                <a href="#about" class="hover:text-white transition">About</a>
+                <a href="#projects" class="hover:text-white transition">Projects</a>
+                <a href="#skills" class="hover:text-white transition">Skills</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="about" class="max-w-5xl mx-auto px-6 py-24 md:py-32 flex flex-col justify-center">
+        <p class="text-indigo-400 font-mono text-sm mb-3">// Hi, my name is</p>
+        <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-4">
+            Muhammad Ebaad.
+        </h1>
+        <h2 class="text-3xl md:text-5xl font-bold text-gray-400 mb-6">
+            Software Engineer.
+        </h2>
+        <p class="text-gray-400 max-w-xl text-lg mb-8 leading-relaxed">
+            I build robust, high-performance web applications and scalable software systems. I specialize in bridging clean code with modern architecture to deliver exceptional digital experiences.
+        </p>
+        <div>
+            <a href="#projects" class="inline-block bg-indigo-600 hover:bg-indigo-500 text-white font-medium px-6 py-3 rounded-lg transition shadow-lg shadow-indigo-600/20">
+                View My Work
+            </a>
+        </div>
+    </header>
+
+    <!-- Projects Section -->
+    <section id="projects" class="max-w-5xl mx-auto px-6 py-20 border-t border-gray-800">
+        <h2 class="text-3xl font-bold text-white mb-12 flex items-center">
+            <span class="text-indigo-400 font-mono text-xl mr-2">01.</span> Featured Projects
+        </h2>
+        
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Project Card 1 -->
+            <div class="bg-gray-800/50 border border-gray-700/50 p-6 rounded-xl hover:border-indigo-500/50 transition duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-xs font-mono text-indigo-400 uppercase tracking-widest">SaaS Web App</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">TaskFlow Dashboard</h3>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">
+                        A real-time project management tool featuring drag-and-drop kanban boards, team analytics, and instant notification dispatches.
+                    </p>
+                </div>
+                <div>
+                    <div class="flex flex-wrap gap-2 mb-4 text-xs font-mono text-gray-400">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <a href="#" class="text-sm font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center group">
+                        View Live <span class="transform group-hover:translate-x-1 transition-transform ml-1">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="bg-gray-800/50 border border-gray-700/50 p-6 rounded-xl hover:border-indigo-500/50 transition duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-xs font-mono text-indigo-400 uppercase tracking-widest">E-Commerce</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">ShopSwift Platform</h3>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">
+                        A blazing fast e-commerce application integrated with Stripe API, inventory tracking, and an automated checkout workflow.
+                    </p>
+                </div>
+                <div>
+                    <div class="flex flex-wrap gap-2 mb-4 text-xs font-mono text-gray-400">
+                        <span>Next.js</span>
+                        <span>Tailwind</span>
+                        <span>PostgreSQL</span>
+                    </div>
+                    <a href="#" class="text-sm font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center group">
+                        View Live <span class="transform group-hover:translate-x-1 transition-transform ml-1">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="max-w-5xl mx-auto px-6 py-20 border-t border-gray-800">
+        <h2 class="text-3xl font-bold text-white mb-12 flex items-center">
+            <span class="text-indigo-400 font-mono text-xl mr-2">02.</span> Technical Skills
+        </h2>
+        
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+            <div class="bg-gray-800/30 border border-gray-800 p-4 rounded-lg font-mono text-sm hover:bg-gray-800 transition">JavaScript (ES6+)</div>
+            <div class="bg-gray-800/30 border border-gray-800 p-4 rounded-lg font-mono text-sm hover:bg-gray-800 transition">TypeScript</div>
+            <div class="bg-gray-800/30 border border-gray-800 p-4 rounded-lg font-mono text-sm hover:bg-gray-800 transition">React / Next.js</div>
+            <div class="bg-gray-800/30 border border-gray-800 p-4 rounded-lg font-mono text-sm hover:bg-gray-800 transition">Node.js / Express</div>
+            <div class="bg-gray-800/30 border border-gray-800 p-4 rounded-lg font-mono text-sm hover:bg-gray-800 transition">Tailwind CSS</div>
+            <div class="bg-gray-800/30 border border-gray-800 p-4 rounded-lg font-mono text-sm hover:bg-gray-800 transition">RESTful APIs</div>
+            <div class="bg-gray-800/30 border border-gray-800 p-4 rounded-lg font-mono text-sm hover:bg-gray-800 transition">Git / GitHub</div>
+            <div class="bg-gray-800/30 border border-gray-800 p-4 rounded-lg font-mono text-sm hover:bg-gray-800 transition">PostgreSQL / SQL</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="max-w-5xl mx-auto px-6 py-24 text-center border-t border-gray-800">
+        <p class="text-indigo-400 font-mono text-sm mb-3">03. What's Next?</p>
+        <h2 class="text-4xl font-bold text-white mb-4">Get In Touch</h2>
+        <p class="text-gray-400 max-w-md mx-auto mb-8 text-sm md:text-base">
+            Whether you have an upcoming project, a role opening, or just want to chat software architecture, my inbox is always open.
+        </p>
+        <a href="mailto:ebaad.dev@example.com" class="inline-block border border-indigo-500 text-indigo-400 hover:bg-indigo-500/10 font-medium px-6 py-3 rounded-lg transition">
+            Say Hello
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 border-t border-gray-800/50 text-xs font-mono text-gray-500">
+        <p>Designed & Built by Muhammad Ebaad &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
